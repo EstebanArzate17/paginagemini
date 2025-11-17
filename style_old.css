@@ -1,0 +1,130 @@
+/* ------------------------ */
+/* PALETA Y TIPOGRAFÍA */
+/* ------------------------ */
+
+:root {
+    --negro: #000;
+    --blanco: #fff;
+    --dorado1: #FFD700;
+    --dorado2: #B8860B;
+
+    --grad-dorado: linear-gradient(90deg, var(--dorado1), var(--dorado2));
+    --font-logo: 'Great Vibes', cursive;
+}
+
+/* Fondo global negro */
+body {
+    background-color: var(--negro) !important;
+    color: var(--blanco) !important;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ------------------------ */
+/* HEADER */
+/* ------------------------ */
+
+header, nav.navbar {
+    background: var(--negro) !important;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+.nav-link {
+    color: var(--blanco) !important;
+    transition: .3s ease;
+}
+
+.nav-link:hover {
+    color: var(--dorado1) !important;
+}
+
+/* LOGO */
+.logo-title {
+    font-family: var(--font-logo);
+    font-size: 42px;
+    color: #FFD700 !important;  /* dorado sólido */
+    text-shadow: 2px 2px 4px black; /* brillo elegante */
+    text-decoration: none;
+}
+
+
+/* ------------------------ */
+/* TARJETAS DE PRODUCTO */
+/* ------------------------ */
+
+.product-card {
+    background-color: #111 !important;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.25);
+}
+
+/* Botón dorado */
+.btn-dorado {
+    background: var(--grad-dorado);
+    border: none;
+    color: black !important;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-dorado:hover {
+    filter: brightness(1.2);
+    transform: scale(1.03);
+}
+
+/* ------------------------ */
+/* TITULOS */
+/* ------------------------ */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--blanco);
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    background: var(--grad-dorado);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+}
+
+/* ------------------------ */
+/* FOOTER */
+/* ------------------------ */
+
+footer {
+    background-color: #0a0a0a;
+    padding: 40px 0;
+    border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+footer p, footer a {
+    color: var(--blanco) !important;
+}
+
+footer a:hover {
+    color: var(--dorado1) !important;
+}
+
+/* ------------------------ */
+/* CARRUSEL */
+/* ------------------------ */
+
+.carousel-item img {
+    height: 75vh;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    text-shadow: 2px 2px 15px black;
+}
+
